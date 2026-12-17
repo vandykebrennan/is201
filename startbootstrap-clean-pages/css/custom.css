@@ -1,0 +1,51 @@
+body {
+    color: #4a5b6a;
+}
+
+header.masthead {
+    background-color: #17324d;
+    background-image: url("https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1920&q=85");
+}
+
+header.masthead::before {
+    background-color: #17324d;
+    opacity: 0.78;
+}
+
+header.masthead .site-heading h1 {
+    font-size: 2.25rem;
+}
+
+@media (min-width: 768px) {
+    header.masthead .site-heading h1 {
+        font-size: 3.5rem;
+    }
+}
+
+.post-title {
+    color: #17324d;
+}
+
+.post-preview strong {
+    color: #a8432d;
+}
+
+.btn-primary {
+    background-color: #17324d;
+    border-color: #17324d;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: #a8432d;
+    border-color: #a8432d;
+}
+
+footer {
+    background-color: #d7e6ee;
+}
+
+hr.my-4 {
+    border-color: #e9bd7a;
+    opacity: 1;
+}

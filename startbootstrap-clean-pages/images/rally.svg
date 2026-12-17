@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 360" font-family="Arial, sans-serif" font-weight="700" font-size="28" fill="#ffffff" text-anchor="middle">
+  <defs>
+    <g id="ball">
+      <circle r="24" fill="#fff6ea" stroke="#10292f" stroke-width="3"/>
+      <path d="M-23 -6C-8 -10 8 -4 14 19M-14 -19C2 -16 18 -6 23 6M-19 14C-14 2 -6 -4 4 -7" fill="none" stroke="#10292f" stroke-width="2.5"/>
+    </g>
+    <pattern id="mesh" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 0H10M0 0V10" stroke="#ffffff" stroke-width="1.6" fill="none"/></pattern>
+  </defs>
+  <!-- Net, seen from a slight angle -->
+  <path d="M500 150L540 128V232L500 256Z" fill="url(#mesh)"/>
+  <path d="M500 150L540 128M500 256L540 232" stroke="#ffffff" stroke-width="6"/>
+  <path d="M500 140V360M540 118V346" stroke="#0a3642" stroke-width="9"/>
+  <!-- Path of the ball -->
+  <g fill="none" stroke="#ffd23f" stroke-width="5" stroke-dasharray="2 13" stroke-linecap="round">
+    <path d="M100 262Q190 10 280 190"/><path d="M280 190Q350 -30 440 104"/><path d="M440 104Q610 64 716 330"/>
+  </g>
+  <use xlink:href="#ball" x="100" y="262"/><use xlink:href="#ball" x="280" y="190"/><use xlink:href="#ball" x="440" y="104"/><use xlink:href="#ball" x="716" y="334"/>
+  <text x="100" y="322">Pass</text><text x="280" y="250">Set</text><text x="490" y="62">Attack</text><text x="636" y="345">Point</text>
+</svg>

@@ -1,0 +1,203 @@
+/* Styles for volleyball.html */
+
+body {
+    margin: 0;
+    background-color: #0f4c5c;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+h1 {
+    font-size: 60px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 38px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+p {
+    margin-bottom: 18px;
+}
+
+a {
+    color: white;
+}
+
+a:hover {
+    color: #ffd23f;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Navigation */
+
+.navigation {
+    max-width: 1080px;
+    margin: auto;
+    padding: 20px;
+}
+
+.navigation a {
+    margin-right: 24px;
+}
+
+/* Introduction */
+
+.introduction {
+    max-width: 1080px;
+    margin: auto;
+    padding: 40px 24px;
+}
+
+.introduction p {
+    font-size: 21px;
+}
+
+.page-links {
+    list-style-type: none;
+    padding: 0;
+}
+
+.page-links li {
+    display: inline-block;
+    margin-right: 24px;
+    margin-bottom: 10px;
+}
+
+.volleyball-image {
+    display: block;
+    width: 100%;
+    max-width: 860px;
+    margin: 20px auto;
+}
+
+/* Volleyball rules */
+
+.rally-section {
+    background-color: #e88d4f;
+    color: #10292f;
+    border-top: 8px solid white;
+    padding: 50px 24px;
+}
+
+.rally-section h2,
+.rally-section p,
+.volleyball-rules {
+    max-width: 1080px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.volleyball-rules {
+    padding-left: 40px;
+}
+
+.volleyball-rules li {
+    margin-bottom: 10px;
+}
+
+.volleyball-rules > li {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.volleyball-rules ul {
+    font-size: 18px;
+    font-weight: normal;
+    margin-top: 8px;
+}
+
+/* Volleyball rotations */
+
+.rotation-section {
+    max-width: 1080px;
+    margin: auto;
+    padding: 50px 24px;
+}
+
+.court-image {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    margin: 25px auto;
+}
+
+/* YouTube video */
+
+.video-section {
+    background-color: #0a3642;
+    padding: 50px 24px;
+    text-align: center;
+}
+
+.youtube-video {
+    display: block;
+    width: 100%;
+    max-width: 800px;
+    height: 450px;
+    border: none;
+    margin: 25px auto;
+}
+
+/* Tableau dashboard */
+
+.stats-section {
+    max-width: 1080px;
+    margin: auto;
+    padding: 50px 24px;
+}
+
+.tableau-graph {
+    display: block;
+    width: 100%;
+    height: 760px;
+    border: none;
+    background-color: white;
+    margin-top: 25px;
+}
+
+.source {
+    font-size: 16px;
+    margin-top: 14px;
+}
+
+/* Link to the volleyball game */
+
+.game-section {
+    background-color: #ffd23f;
+    color: #10292f;
+    text-align: center;
+    padding: 50px 24px;
+}
+
+.button {
+    display: inline-block;
+    padding: 14px 26px;
+    background-color: #10292f;
+    color: white;
+    border-radius: 5px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.button:hover {
+    background-color: #0f4c5c;
+    color: white;
+}
+
+/* Footer */
+
+.footer {
+    text-align: center;
+    padding: 20px;
+}
